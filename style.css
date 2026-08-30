@@ -25,9 +25,6 @@ h3, p { color: var(--text); }
 html, body { 
     background-color: var(--background); 
     height: 100%;
-    scroll-snap-type: y mandatory;
-    scroll-behavior: smooth;
-    overflow-y: scroll;
 }
 
 /* 
@@ -102,16 +99,5 @@ html, body {
 
 #links {
     display: flex;
-    justify-content: center;
-}
-
-/*
-    Second age
-*/
-
-#second_page { 
-    background-color: var(--background); 
-    display: flex;
-    align-items: center;
     justify-content: center;
 }
